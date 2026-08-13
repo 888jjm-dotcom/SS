@@ -1,0 +1,90 @@
+Thank you for playing Simple Solitaire. This page covers common questions and how to get help.
+
+About the game
+Simple Solitaire is classic Klondike solitaire. Cards are moved by drag and drop only—there is no tap-to-auto-move—so play feels closer to a real table.
+
+Quick start
+Open the app and tap Play.
+
+Build the tableau down in alternating colors.
+
+Build foundations up by suit, Ace through King.
+
+Tap the stock to draw; play from the top of the waste.
+
+Only a King may fill an empty tableau column.
+
+When the stock is empty, tap it again to recycle the waste.
+
+For a fuller overview, open Rules on the main menu.
+
+Settings
+Open Settings from the main menu or the in-game pause menu.
+
+Setting	What it does
+Appearance	Light, Dark, or Auto (follows your device)
+Draw 1 / Draw 3	How many cards are flipped from the stock each draw. Applies on the next new game.
+Time scoring	When on, a speed bonus may be added when you win. When off, only card points count. Applies on the next new game.
+Haptics	Turn vibration feedback on or off (immediate).
+Draw 1 vs Draw 3 changes difficulty, not the scoring formula. Both modes use the same point rules.
+
+Scoring (summary)
++10 — card moved to a foundation
+
++5 — face-down tableau card flipped
+
+−1 — each move (including draws and recycles)
+
+−15 — card moved from foundation back to the tableau
+
+If time scoring is on:
+Speed bonus = max(0, 700 − time in seconds) at the end of a won game. There is no time penalty—slow games simply earn no bonus.
+
+Details also appear on the win screen via the ⓘ buttons.
+
+Controls
+Drag face-up cards or valid runs to move them.
+
+Undo — reverse recent moves (toolbar).
+
+Pause — menu button: Resume, Settings, New Game, Main Menu.
+
+The clock pauses while the pause menu is open.
+
+Troubleshooting
+Settings didn’t apply
+Draw mode and time scoring apply when you start a new game, not mid-deal.
+
+I can’t drop a card
+Check Klondike rules: alternating colors down the tableau, same suit up the foundations, Kings only on empty columns. Only legal runs can be dragged.
+
+Drag feels off
+Try lifting slightly before moving. Make sure you’re grabbing a face-up card or a valid sequence.
+
+Time bonus is 0
+Time scoring must be on for that deal, and the bonus is max(0, 700 − seconds). Games longer than about 11 minutes 40 seconds earn no speed bonus.
+
+Leaderboard / name
+If your build includes leaderboards, submit from the win screen. Leave the name blank if the app allows anonymous submit. (If your shipping build has no online features, ignore this section.)
+
+App crashed or froze
+Force-quit and reopen. Update to the latest version from the App Store. Restart your device if the problem continues.
+
+Privacy
+Simple Solitaire does not collect personal data for analytics or advertising as described in our Privacy Policy.
+Privacy Policy: [link to your privacy policy URL]
+
+Contact support
+Need more help, found a bug, or have a suggestion?
+
+Email: 888jjm@gmail.com
+
+Please include:
+Device model (e.g. iPhone 15)
+iOS / iPadOS / macOS version
+App version (from the App Store or Settings → General → iPhone Storage, if shown)
+A short description of what happened and steps to reproduce
+We aim to respond within a few business days.
+
+Accessibility
+Simple Solitaire respects system Reduce Motion where implemented and supports Light/Dark appearance. Card faces use clear rank and suit markings for readability.
